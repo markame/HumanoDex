@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HumanoDex.View.NovoHumano"
+             Title="NovoHumano">
+    <ScrollView>
+    <VerticalStackLayout Spacing="20" Margin="20,0,20,0">
+        <Frame BorderColor="black">
+            <Image Source="images.png">
+            </Image>
+        </Frame>
+        <StackLayout Orientation="Vertical" >
+            <Label Text="Nome do Humano:">
+            </Label>
+            <Entry></Entry>
+            <Label Text="Idade:">
+            </Label>
+            <Entry></Entry>
+            <Label Text="Peso:">
+            </Label>
+            <Entry></Entry>
+            <Label Text="Altura:">
+            </Label>
+            <Entry></Entry>
+            <Label Text="Genero:">
+            </Label>
+            <Entry></Entry>
+
+        </StackLayout>
+            <StackLayout>
+                <Button Text="Salvar"></Button>
+            </StackLayout>
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
